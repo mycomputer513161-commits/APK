@@ -1,0 +1,8 @@
+{
+  "appId": "com.alshareeda.cafeteria",
+  "appName": "Cafeteria Al-Shareeda",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
